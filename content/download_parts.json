@@ -1,0 +1,144 @@
+{
+  "_instructions": "Countries whose download is split into parts. publish_downloads.py builds one zip per part, <stem>_<slug>_data.zip, holding the rows whose location code starts with the part's code; the dashboard shows a selector with the parts. Changing a code or slug needs `make dashboard-publish` before pushing.",
+  "Brazil": {
+    "label": "State",
+    "code_prefix_length": 2,
+    "parts": [
+      {
+        "code": "11",
+        "slug": "ro",
+        "name": "Rondônia"
+      },
+      {
+        "code": "12",
+        "slug": "ac",
+        "name": "Acre"
+      },
+      {
+        "code": "13",
+        "slug": "am",
+        "name": "Amazonas"
+      },
+      {
+        "code": "14",
+        "slug": "rr",
+        "name": "Roraima"
+      },
+      {
+        "code": "15",
+        "slug": "pa",
+        "name": "Pará"
+      },
+      {
+        "code": "16",
+        "slug": "ap",
+        "name": "Amapá"
+      },
+      {
+        "code": "17",
+        "slug": "to",
+        "name": "Tocantins"
+      },
+      {
+        "code": "21",
+        "slug": "ma",
+        "name": "Maranhão"
+      },
+      {
+        "code": "22",
+        "slug": "pi",
+        "name": "Piauí"
+      },
+      {
+        "code": "23",
+        "slug": "ce",
+        "name": "Ceará"
+      },
+      {
+        "code": "24",
+        "slug": "rn",
+        "name": "Rio Grande do Norte"
+      },
+      {
+        "code": "25",
+        "slug": "pb",
+        "name": "Paraíba"
+      },
+      {
+        "code": "26",
+        "slug": "pe",
+        "name": "Pernambuco"
+      },
+      {
+        "code": "27",
+        "slug": "al",
+        "name": "Alagoas"
+      },
+      {
+        "code": "28",
+        "slug": "se",
+        "name": "Sergipe"
+      },
+      {
+        "code": "29",
+        "slug": "ba",
+        "name": "Bahia"
+      },
+      {
+        "code": "31",
+        "slug": "mg",
+        "name": "Minas Gerais"
+      },
+      {
+        "code": "32",
+        "slug": "es",
+        "name": "Espírito Santo"
+      },
+      {
+        "code": "33",
+        "slug": "rj",
+        "name": "Rio de Janeiro"
+      },
+      {
+        "code": "35",
+        "slug": "sp",
+        "name": "São Paulo"
+      },
+      {
+        "code": "41",
+        "slug": "pr",
+        "name": "Paraná"
+      },
+      {
+        "code": "42",
+        "slug": "sc",
+        "name": "Santa Catarina"
+      },
+      {
+        "code": "43",
+        "slug": "rs",
+        "name": "Rio Grande do Sul"
+      },
+      {
+        "code": "50",
+        "slug": "ms",
+        "name": "Mato Grosso do Sul"
+      },
+      {
+        "code": "51",
+        "slug": "mt",
+        "name": "Mato Grosso"
+      },
+      {
+        "code": "52",
+        "slug": "go",
+        "name": "Goiás"
+      },
+      {
+        "code": "53",
+        "slug": "df",
+        "name": "Distrito Federal"
+      }
+    ]
+  }
+}
